@@ -17,3 +17,4 @@ The full source code is provided in `Program.cs`.
 
 ## Output
 A screenshot below demonstrates the program running and producing output.
+![Program Output](Screenshot%202026-02-03%20201217.png)
